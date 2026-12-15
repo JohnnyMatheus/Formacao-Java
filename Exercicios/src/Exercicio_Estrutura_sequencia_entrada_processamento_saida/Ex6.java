@@ -28,6 +28,8 @@ public class Ex6 {
 		System.out.printf("TRAPEZIO: %.3f%n", (A + B) / C);
 		System.out.printf("QUADRADO: %.3f%n", Math.pow(B, 2));
 		System.out.printf("RETANGULO: %.3f%n", A * B);
+		
+		sc.close();
 
 	}
 
