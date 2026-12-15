@@ -25,11 +25,9 @@ public class Ex6 {
 		C = sc.nextDouble();
 		System.out.printf("TRIANGULO: %.3f%n", (A * C));
 		System.out.printf("CIRCULO: %.3f%n", Math.PI * Math.pow(C, 2));
-		System.out.printf("TRAPEZIO: %.3f%n", (A + B)/C);
-		System.out.printf("QUADRADO: %.3f%n", Math.pow(B,2));
-		System.out.printf("RETANGULO: %.3f%n",A*B);
-		
-		
+		System.out.printf("TRAPEZIO: %.3f%n", (A + B) / C);
+		System.out.printf("QUADRADO: %.3f%n", Math.pow(B, 2));
+		System.out.printf("RETANGULO: %.3f%n", A * B);
 
 	}
 
