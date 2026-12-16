@@ -1,5 +1,8 @@
 package Exercicio_Estrutura_Condicional;
 
+import java.util.Locale;
+import java.util.Scanner;
+
 public class Ex7 {
 
 	public static void main(String[] args) {
@@ -12,6 +15,9 @@ public class Ex7 {
 		 * ponto estiver sobre um dos eixos escreva “Eixo X” ou “Eixo Y”, conforme for a
 		 * situação
 		 */
+		Locale.setDefault(Locale.US);
+		Scanner sc = new Scanner(System.in);
+		
 	}
 
 }
