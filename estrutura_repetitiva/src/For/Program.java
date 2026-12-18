@@ -8,13 +8,13 @@ public class Program {
 		Scanner sc = new Scanner(System.in);
 
 		int N = sc.nextInt();
-		int soma =   0;
-		
+		int soma = 0;
+
 		for (int i = 0; i < N; i++) {
-			int x =  sc.nextInt();
-			soma +=x;
+			int x = sc.nextInt();
+			soma += x;
 		}
-		
+
 		System.out.println(soma);
 
 	}
