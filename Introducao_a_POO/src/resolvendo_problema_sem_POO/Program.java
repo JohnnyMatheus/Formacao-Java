@@ -1,0 +1,37 @@
+package resolvendo_problema_sem_POO;
+
+import java.util.Locale;
+import java.util.Scanner;
+
+public class Program {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		Locale.setDefault(Locale.US);
+		Scanner sc = new Scanner(System.in);
+
+		double xA, xB, xC, yA, yB, yC, areaX, areaY, p;
+
+		System.out.println("Entre com as medidas do triangulo X: ");
+		xA = sc.nextDouble();
+		xB = sc.nextDouble();
+		xC = sc.nextDouble();
+
+		p = (xA + xB + xC) / 2;
+		areaX = Math.sqrt(p * (p - xA) * (p - xB) * (p - xC));
+		System.out.printf("Area do triangulo X: %.4f%n", areaX);
+
+		System.out.println("Entre com as medidas do triangulo Y: ");
+		yA = sc.nextDouble();
+		yB = sc.nextDouble();
+		yC = sc.nextDouble();
+
+		p = (yA + yB + yC) / 2;
+		areaY = Math.sqrt(p * (p - yA) * (p - yB) * (p - yC));
+		System.out.printf("Area do triangulo X: %.4f%n", areaY);
+
+		sc.close();
+	}
+
+}

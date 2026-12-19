@@ -37,11 +37,6 @@ public class Program {
 		System.out.println(vect[1]);
 		System.out.println(vect[2]);
 		
-		String palavra1 = vect[0];
-		String palavra2 = vect[1];
-		String palavra3 = vect[2];
-		
-		
 		
 		
 		
