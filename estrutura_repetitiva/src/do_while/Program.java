@@ -13,7 +13,7 @@ public class Program {
 		// repetir o programa.
 
 		// Fórmula f = 9*c/5 + 32
-		System.out.flush();
+		
 		Scanner sc = new Scanner(System.in);
 		char pergunta = 's';
 
