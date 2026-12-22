@@ -17,5 +17,16 @@ public class Produto {
 		this.Quantidade -= qtd;
 	}
 	
+	
+	public String toString() {
+		return Nome 
+				+", $ "
+				+ String.format("%.2f", Preco)
+				+ ", "
+				+ Quantidade 
+				+" unidades, Total: " 
+				+String.format("%.2f" ,ValorTotalEstoque());
+	}
+	
 
 }
