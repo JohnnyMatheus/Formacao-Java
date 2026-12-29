@@ -19,6 +19,10 @@ public class Program {
 		
 		System.out.print("Qual o valor do dólar? ");
 		conversor.precoDolar = sc.nextDouble();
+		System.out.print("Quantos dolares dejeja comprar? ");
+		conversor.real = sc.nextDouble();
+		
+		System.out.println(conversor.toString());
 		
 		
 	}
