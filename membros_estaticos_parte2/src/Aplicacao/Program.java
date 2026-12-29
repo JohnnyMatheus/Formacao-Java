@@ -9,7 +9,7 @@ public class Program {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		Locale.setDefault(Locale.US);
-		Scanner sc = new Scanner(System.in);
+		Scanner sc = new Scanner(System.in); 
 		Calcular calc = new Calcular();
 
 		System.out.print("Entre com o valor do raio: ");
