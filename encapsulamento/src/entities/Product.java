@@ -4,6 +4,10 @@ public class Product {
 	private String name;
 	private double price;
 	private int quantity;
+	
+	public Product() {
+		
+	}
 
 	public Product(String nome, double price, int quantity) {
 		this.name = name;
@@ -42,7 +46,7 @@ public class Product {
 		return quantity;
 	}
 
-	
+	 
 	
 	
 	// Metodos
